@@ -1,0 +1,17 @@
+requirement,test,expected,actual
+R1,T01,invalid-role,invalid-role
+R1,T02,invalid-units,invalid-units
+"R2,R3",T03a,accepted,accepted
+"R2,R3",T03b,accepted,accepted
+"R2,R3",T03c,accepted,accepted
+"R2,R3",T03d,accepted,accepted
+R2,T04,student-quota-exceeded,student-quota-exceeded
+R3,T05,accepted,accepted
+R3,T06,daily-limit-reached,daily-limit-reached
+R4,T07,duplicate-retry,duplicate-retry
+R4,T08,id-conflict,id-conflict
+R4,T09,5,5
+R5,T10,student-quota-exceeded,student-quota-exceeded
+R5,T11a,accepted,accepted
+R5,T11b,daily-limit-reached,daily-limit-reached
+R6,T12,True,True

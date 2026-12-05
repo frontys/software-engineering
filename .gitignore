@@ -1,0 +1,6 @@
+_templates/
+lab-02/se-lab02/repo/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
